@@ -1,1 +1,1 @@
-# discord-stuff
+Stuff for Discord Servers
