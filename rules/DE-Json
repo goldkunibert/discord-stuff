@@ -1,0 +1,55 @@
+{
+  "content": "",
+  "embeds": [
+    {
+      "title": "📜 Serverregeln",
+      "description": "Willkommen! Damit sich alle wohlfühlen, gelten hier ein paar einfache Regeln. Mit dem Beitritt akzeptierst du sie.",
+      "color": 5793266,
+      "fields": [
+        {
+          "name": "1. Respekt",
+          "value": "Behandle andere so, wie du selbst behandelt werden willst. Normale Schimpfwörter im Spaß (z. B. „scheiße“) sind okay, persönliche Angriffe, Mobbing und dauerhaftes Provozieren nicht."
+        },
+        {
+          "name": "2. Kein Hass, keine Diskriminierung",
+          "value": "Beleidigungen oder Hetze gegen Gruppen (wegen Herkunft, Religion, Geschlecht, sexueller Orientierung, Behinderung o. Ä.) sind verboten. Das gilt auch für Codes, Symbole und Umgehungsversuche."
+        },
+        {
+          "name": "3. Keine extremen Inhalte",
+          "value": "Keine Nazi-Symbolik oder -Verherrlichung, keine Gewaltdarstellungen, keine Drohungen, kein NSFW oder sexuelle Inhalte. Das gilt für Text, Bilder, Profile und Namen."
+        },
+        {
+          "name": "4. Privatsphäre",
+          "value": "Poste keine privaten Daten anderer (Adresse, Telefonnummer, Fotos, Screenshots aus privaten Chats) ohne Erlaubnis. Doxxing führt zum sofortigen Bann."
+        },
+        {
+          "name": "5. Kein Spam und keine Werbung",
+          "value": "Keine Massenpings, kein Flooding, keine Fremdwerbung, keine Einladungslinks anderer Server und keine Selbstpromotion ohne Erlaubnis. Scam- und Phishing-Links führen zum Bann."
+        },
+        {
+          "name": "6. Richtiger Kanal, richtige Sprache",
+          "value": "Nutze die Kanäle für ihren Zweck. Deutsch und Englisch sind beide willkommen."
+        },
+        {
+          "name": "7. Ernste Themen",
+          "value": "Wenn du oder jemand anderes in Not ist, melde dich bei einem Mod (per DM oder Ticket). Hilfe in Deutschland: Telefonseelsorge 0800 111 0 111 (kostenlos, rund um die Uhr)."
+        },
+        {
+          "name": "8. Discord-Regeln",
+          "value": "Es gelten die Discord-Nutzungsbedingungen und Community-Richtlinien. Das Mindestalter ist 13 Jahre."
+        },
+        {
+          "name": "9. Moderation",
+          "value": "Das Mod-Team hat das letzte Wort. Wenn du mit einer Entscheidung nicht einverstanden bist, melde dich per DM oder Ticket, nicht öffentlich im Chat. Wir behalten uns vor, auch bei nicht ausdrücklich genannten Fällen einzugreifen."
+        },
+        {
+          "name": "⚖️ Sanktionen",
+          "value": "Verwarnung → Timeout → Kick → Bann. Bei schweren Verstößen springen wir direkt zum Bann."
+        }
+      ],
+      "footer": {
+        "text": "Danke, dass du dich an die Regeln hältst! 💙"
+      }
+    }
+  ]
+}
